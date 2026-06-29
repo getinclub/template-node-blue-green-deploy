@@ -1,0 +1,8 @@
+{
+  "name": "template-node-blue-green-deploy",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/blue_green.test.js",
+    "simulate": "node deploy_monitor.js"
+  }
+}
